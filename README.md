@@ -184,6 +184,8 @@ Outside of code, I'm a **photographer** — my work is sold in galleries and at 
 
 ![](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=oliver-lebaigue-bright-bench&theme=holi&animation=rise&duration=10&exclude=Tex)
 
+![](https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=oliver-lebaigue-bright-bench&theme=holi&animation=rise&duration=1&utcOffset=0)
+
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=oliver-lebaigue-bright-bench&theme=dark&hide_border=true" alt="Streak Stats" />
 
 <br/><br/>
