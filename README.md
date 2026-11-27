@@ -180,8 +180,10 @@ Outside of code, I'm a **photographer** — my work is sold in galleries and at 
 
 <br/>
 
-<img src="https://github-readme-stats.vercel.app/api?username=oliver-lebaigue-bright-bench&show_icons=true&layout=compact&theme=transparent&text_color=cdd6f4&hide_border=true&icon_color=cba6f7&title_color=94e2d5&langs_count=8&hide_rank=true" alt="GitHub Stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=oliver-lebaigue-bright-bench&layout=compact&theme=transparent&text_color=cdd6f4&hide_border=true&icon_color=cba6f7&title_color=94e2d5&langs_count=5" alt="Top Languages" />
+![](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=oliver-lebaigue-bright-bench&theme=holi&animation=rise&duration=1)
+
+![](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=oliver-lebaigue-bright-bench&theme=apprenticeship&animation=rise&duration=10&exclude=Tex)
+
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=oliver-lebaigue-bright-bench&theme=dark&hide_border=true" alt="Streak Stats" />
 
 <br/><br/>
