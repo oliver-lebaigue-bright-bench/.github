@@ -174,15 +174,10 @@ Outside of code, I'm a **photographer** — my work is sold in galleries and at 
 
 <div align="center">
 
-<!-- Live Site Health, Visitors & Infrastructure Status -->
+<!-- Live Site Health & Visitors -->
 <a href="https://luminus-labs.netlify.app" target="_blank"><img src="https://img.shields.io/website?url=https%3A%2F%2Fluminus-labs.netlify.app&up_message=ONLINE&down_message=OFFLINE&up_color=a6e3a1&down_color=f38ba8&style=for-the-badge&label=LUMINUS%20LABS&labelColor=1e1e2e" alt="Luminus Labs Status" /></a>
 <a href="https://pet-paths.netlify.app" target="_blank"><img src="https://img.shields.io/website?url=https%3A%2F%2Fpet-paths.netlify.app&up_message=ONLINE&down_message=OFFLINE&up_color=a6e3a1&down_color=f38ba8&style=for-the-badge&label=PET%20PATHS&labelColor=1e1e2e" alt="Pet Paths Status" /></a>
 <img src="https://komarev.com/ghpvc/?username=oliver-lebaigue-bright-bench&style=for-the-badge&color=cba6f7&label=PROFILE+VIEWS&labelColor=1e1e2e" alt="Profile Views" />
-
-<!-- Optional: Discord Server Live Online Count & Uptime Kuma Self-Hosted Ping -->
-<!-- Replace YOUR_SERVER_ID and YOUR_STATUS_DOMAIN -->
-<a href="https://discord.gg/FSEqyNRRXa" target="_blank"><img src="https://img.shields.io/discord/YOUR_SERVER_ID?style=for-the-badge&logo=discord&logoColor=white&label=DISCORD%20ONLINE&color=89b4fa&labelColor=1e1e2e" alt="Discord Online" /></a>
-<img src="https://YOUR_STATUS_DOMAIN/api/badge/1/uptime/24?style=for-the-badge&label=SERVER%20UPTIME&color=94e2d5&labelColor=1e1e2e" alt="Self-Hosted Server Uptime" />
 
 <br/><br/>
 
@@ -190,24 +185,16 @@ Outside of code, I'm a **photographer** — my work is sold in galleries and at 
 <table>
   <tr>
     <td width="50%" align="center" valign="middle">
-      <h4>⏱️ IDE Activity (WakaTime)</h4>
-      <img src="https://github-readme-stats.vercel.app/api/wakatime?username=YOUR_WAKATIME_USER&theme=catppuccin_mocha&hide_border=true&layout=compact" alt="WakaTime Coding Stats" />
-    </td>
-    <td width="50%" align="center" valign="middle">
-      <h4>🌦️ Live Local Weather</h4>
-      <img src="https://wttr.in/Pembrokeshire_0pqm.png" alt="Live Weather in Pembrokeshire" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center" valign="middle">
       <h4>🎮 Steam Presence</h4>
-      <a href="https://steamcommunity.com/profiles/YOUR_STEAM_ID64" target="_blank">
-        <img src="https://steamsignature.com/card/0/YOUR_STEAM_ID64.png" alt="Steam Profile Card" />
+      <a href="https://steamcommunity.com/profiles/76561198770254202/" target="_blank">
+        <img src="https://steamsignature.com/card/0/76561198770254202.png" alt="Steam Profile Card" />
       </a>
     </td>
     <td width="50%" align="center" valign="middle">
       <h4>🦉 Language Streak (Duolingo)</h4>
-      <img src="https://duolingo-stats-card.vercel.app/api?username=YOUR_DUOLINGO_USER&theme=catppuccin_mocha" alt="Duolingo Stats Card" />
+      <a href="https://www.duolingo.com/profile/oliverleba" target="_blank">
+        <img src="https://duolingo-stats-card.vercel.app/api?username=oliverleba&theme=catppuccin_mocha" alt="Duolingo Stats Card" />
+      </a>
     </td>
   </tr>
 </table>
