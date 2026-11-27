@@ -175,7 +175,12 @@ Outside of code, I'm a **photographer** — my work is sold in galleries and at 
 <div align="center">
 
 <!-- Dynamic Contribution Graph -->
-<iframe frameBorder="0" height="138px" width="585px" src="https://git-graph.vercel.app/embed/oliver-lebaigue-bright-bench?showColorLegend=true&showWeekdayLabels=true&showMonthLabels=true&showTotalCount=true&blockMargin=2&blockRadius=3&blockSize=8&fontSize=12&weekStart=3&year=2026"></iframe>
+<img 
+  src="https://git-graph.vercel.app/api/oliver-lebaigue-bright-bench?showColorLegend=true&showWeekdayLabels=true&showMonthLabels=true&showTotalCount=true&blockMargin=2&blockRadius=3&blockSize=8&fontSize=12&weekStart=3&year=2026" 
+  alt="GitHub contribution graph for oliver-lebaigue-bright-bench" 
+  width="585" 
+  height="138" 
+/>
 
 <br/>
 
