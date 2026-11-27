@@ -176,11 +176,10 @@ Outside of code, I'm a **photographer** — my work is sold in galleries and at 
 
 <!-- Dynamic Contribution Graph -->
 <img 
-  src="https://github-readme-activity-graph.vercel.app/graph?username=oliver-lebaigue-bright-bench&theme=github-compact" 
-  alt="GitHub contribution graph" 
+  src="https://ghchart.rshah.org/oliver-lebaigue-bright-bench" 
+  alt="GitHub contribution graph for oliver-lebaigue-bright-bench" 
   width="585" 
 />
-
 <br/>
 
 <img src="https://github-readme-stats.vercel.app/api?username=oliver-lebaigue-bright-bench&show_icons=true&layout=compact&theme=transparent&text_color=cdd6f4&hide_border=true&icon_color=cba6f7&title_color=94e2d5&langs_count=8&hide_rank=true" alt="GitHub Stats" />
