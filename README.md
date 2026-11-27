@@ -175,7 +175,11 @@ Outside of code, I'm a **photographer** — my work is sold in galleries and at 
 <div align="center">
 
 <!-- Dynamic Contribution Graph -->
-![oliver-lebaigue-bright-bench's GitHub activity graph](https://github-readme-activity-graph.vercel.app/graph?username=oliver-lebaigue-bright-bench&theme=github-compact)
+<img 
+  src="https://github-readme-activity-graph.vercel.app/graph?username=oliver-lebaigue-bright-bench&theme=github-compact" 
+  alt="GitHub contribution graph" 
+  width="585" 
+/>
 
 <br/>
 
