@@ -201,8 +201,8 @@ Outside of code, I'm a **photographer** — my work is sold in galleries and at 
 
 <br/>
 
-<!-- Dynamic Dev Quote -->
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dracula" alt="Dynamic Dev Quote" />
+<!-- Custom Quote Card -->
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=400&size=15&pause=1000&color=cdd6f4&background=1E1E2E&center=true&vCenter=true&width=820&height=45&lines=%22we+spend+so+much+time+searching+for+the+reason+of+our+existance%2C+that+sometimes+we+forget+to+just+exist%22" alt="Custom Quote" />
 
 </div>
 
