@@ -175,11 +175,11 @@ Outside of code, I'm a **photographer** — my work is sold in galleries and at 
 <div align="center">
 
 <!-- Dynamic Contribution Graph -->
-<img 
-  src="https://ghchart.rshah.org/39d353/oliver-lebaigue-bright-bench" 
-  alt="GitHub contribution graph for oliver-lebaigue-bright-bench" 
-  width="585" 
-/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://ghchart.rshah.org/39d353/oliver-lebaigue-bright-bench" />
+  <source media="(prefers-color-scheme: light)" srcset="https://ghchart.rshah.org/40c463/oliver-lebaigue-bright-bench" />
+  <img alt="GitHub contribution graph for oliver-lebaigue-bright-bench" src="https://ghchart.rshah.org/39d353/oliver-lebaigue-bright-bench" width="585" />
+</picture>
 
 
 <br/>
