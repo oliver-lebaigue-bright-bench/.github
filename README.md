@@ -175,7 +175,7 @@ Outside of code, I'm a **photographer** — my work is sold in galleries and at 
 <div align="center">
 
 <!-- Dynamic Contribution Graph -->
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=oliver-lebaigue-bright-bench&bg_color=00000000&color=cdd6f4&line=cba6f7&point=94e2d5&area=true&hide_border=true" alt="GitHub Activity Graph" />
+<iframe frameBorder="0" height="138px" width="585px" src="https://git-graph.vercel.app/embed/oliver-lebaigue-bright-bench?showColorLegend=true&showWeekdayLabels=true&showMonthLabels=true&showTotalCount=true&blockMargin=2&blockRadius=3&blockSize=8&fontSize=12&weekStart=3&year=2026"></iframe>
 
 <br/>
 
