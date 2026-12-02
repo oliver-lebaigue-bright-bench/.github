@@ -167,6 +167,55 @@ Outside of code, I'm a **photographer** — my work is sold in galleries and at 
 
 <br/>
 
+<!-- SECTION HEADER: LIVE TELEMETRY -->
+<img src="https://capsule-render.vercel.app/api?type=rect&color=1e1e2e&height=45&text=LIVE%20TELEMETRY%20AND%20BEYOND%20GITHUB&fontSize=18&fontColor=cba6f7&stroke=cba6f7&strokeWidth=1" width="100%" alt="Live Telemetry Section" />
+
+<br/>
+
+<div align="center">
+
+<!-- Live Site Health & Visitors -->
+<a href="https://luminus-labs.netlify.app" target="_blank"><img src="https://img.shields.io/website?url=https%3A%2F%2Fluminus-labs.netlify.app&up_message=ONLINE&down_message=OFFLINE&up_color=a6e3a1&down_color=f38ba8&style=for-the-badge&label=LUMINUS%20LABS&labelColor=1e1e2e" alt="Luminus Labs Status" /></a>
+<a href="https://pet-paths.netlify.app" target="_blank"><img src="https://img.shields.io/website?url=https%3A%2F%2Fpet-paths.netlify.app&up_message=ONLINE&down_message=OFFLINE&up_color=a6e3a1&down_color=f38ba8&style=for-the-badge&label=PET%20PATHS&labelColor=1e1e2e" alt="Pet Paths Status" /></a>
+<img src="https://komarev.com/ghpvc/?username=oliver-lebaigue-bright-bench&style=for-the-badge&color=cba6f7&label=PROFILE+VIEWS&labelColor=1e1e2e" alt="Profile Views" />
+
+<br/><br/>
+
+<!-- External Dynamic Cards Grid -->
+<table>
+  <tr>
+    <td width="50%" align="center" valign="middle">
+      <h4>🎮 Steam Presence</h4>
+      <a href="https://steamcommunity.com/profiles/76561198770254202/" target="_blank">
+        <img src="https://steamsignature.com/card/0/76561198770254202.png" alt="Steam Profile Card" />
+      </a>
+    </td>
+    <td width="50%" align="center" valign="middle">
+      <h4>🦉 Language Streak (Duolingo)</h4>
+      <a href="https://www.duolingo.com/profile/oliverleba" target="_blank">
+        <img src="https://duolingo-stats-card.vercel.app/api?username=oliverleba&theme=catppuccin_mocha" alt="Duolingo Stats Card" />
+      </a>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+<!-- Custom Quote Card -->
+<table width="85%">
+  <tr>
+    <td align="center">
+      <br/>
+      <i>"we spend so much time searching for the reason of our existance,<br/>that sometimes we forget to just exist"</i>
+      <br/><br/>
+    </td>
+  </tr>
+</table>
+
+</div>
+
+<br/>
+
 <!-- SECTION HEADER: GITHUB ANALYTICS -->
 <img src="https://capsule-render.vercel.app/api?type=rect&color=1e1e2e&height=45&text=GITHUB%20ANALYTICS%20AND%20CONNECT&fontSize=18&fontColor=cba6f7&stroke=cba6f7&strokeWidth=1" width="100%" alt="GitHub Analytics Section" />
 
